@@ -18,7 +18,8 @@ def functionThree(sumValue):
         print("The sum is greater than 5.")
     else:
         print("The sum is 5 or less.")
-    return 1234
+    return 4456
+
 
 
 # Main function
